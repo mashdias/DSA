@@ -1,0 +1,19 @@
+import java.util.LinkedList;
+import java.util.Queue;
+import java.util.Stack;
+
+public class StackQueueExample {
+    public static void main(String[] args) {
+        Queue<Integer> queue = new LinkedList<>();
+        Stack<Integer> stack = new Stack<>();
+
+        queue.offer(1);
+        queue.offer(2);
+
+        stack.push(10);
+        stack.push(20);
+
+        System.out.println("Queue poll: " + queue.poll()); // 1
+        System.out.println("Stack pop: " + stack.pop());   // 20
+    }
+}

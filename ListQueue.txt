@@ -1,0 +1,15 @@
+import java.util.LinkedList;
+
+public class ListQueue {
+    private LinkedList<String> queue = new LinkedList<>();
+
+    public void enqueue(String val) { queue.addLast(val); }
+    public String dequeue() { return queue.removeFirst(); }
+
+    public static void main(String[] args) {
+        ListQueue q = new ListQueue();
+        q.enqueue("X");
+        q.enqueue("Y");
+        System.out.println(q.dequeue()); // X
+    }
+}

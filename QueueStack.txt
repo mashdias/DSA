@@ -1,0 +1,18 @@
+import java.util.Deque;
+import java.util.LinkedList;
+
+public class QueueStackExample {
+    public static void main(String[] args) {
+        Deque<String> ds = new LinkedList<>();
+
+        // queue behavior
+        ds.addLast("Q1");
+        ds.addLast("Q2");
+        System.out.println("Dequeued: " + ds.removeFirst()); // Q1
+
+        // stack behavior
+        ds.push("S1");
+        ds.push("S2");
+        System.out.println("Popped: " + ds.pop()); // S2
+    }
+}

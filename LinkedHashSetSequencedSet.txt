@@ -1,0 +1,18 @@
+import java.util.SequencedSet;
+import java.util.LinkedHashSet;
+
+public class LinkedHashSetSequencedSetExample {
+    public static void main(String[] args) {
+        SequencedSet<String> set = new LinkedHashSet<>();
+        set.add("first");
+        set.add("second");
+        set.add("third");
+
+        System.out.println(set);           // [first, second, third]
+        System.out.println(set.getFirst()); // first
+        System.out.println(set.getLast());  // third
+
+        SequencedSet<String> rev = set.reversed();
+        System.out.println(rev);           // [third, second, first]
+    }
+}
